@@ -11,7 +11,7 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
 </p>
 
-<p align="center"><img src="docs/screenshot-editor.png" alt="BeepBox Studio editing a song in the full-window layout" width="880"></p>
+<p align="center"><img src="docs/shot-20261214-163333.png" alt="BeepBox Studio editing a song in the full-window layout" width="880"></p>
 
 ## Features
 
