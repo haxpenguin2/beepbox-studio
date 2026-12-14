@@ -1,0 +1,53 @@
+{
+  "_comment": "Each entry is one 'box' you can pick when creating a song. To add another BeepBox mod: add an entry, then run ./setup.sh. 'build': true runs npm install + npm run build; false means the repo already contains the built site. 'bundle': false keeps a box out of the release packages (use it when the upstream license is unclear); it is still available in a source checkout after ./setup.sh.",
+  "boxes": [
+    {
+      "id": "beepbox",
+      "name": "BeepBox",
+      "description": "The original chiptune sequencer.",
+      "repo": "https://github.com/johnnesky/beepbox.git",
+      "ref": "main",
+      "dir": "vendor/beepbox",
+      "build": true,
+      "site": "website",
+      "bundle": true,
+      "license": "MIT"
+    },
+    {
+      "id": "jummbox",
+      "name": "JummBox",
+      "description": "More instruments, effects and modulators.",
+      "repo": "https://github.com/jummbus/jummbox.git",
+      "ref": "main",
+      "dir": "vendor/jummbox",
+      "build": true,
+      "site": "website",
+      "bundle": true,
+      "license": "MIT"
+    },
+    {
+      "id": "ultrabox",
+      "name": "UltraBox",
+      "description": "JummBox plus sample instruments and extra features.",
+      "repo": "https://github.com/ultraabox/ultrabox.git",
+      "ref": "main",
+      "dir": "vendor/ultrabox",
+      "build": false,
+      "site": ".",
+      "bundle": false,
+      "license": "unknown"
+    },
+    {
+      "id": "slarmoosbox",
+      "name": "Slarmoo's Box",
+      "description": "Another JummBox-based mod with its own effects and instruments.",
+      "repo": "https://github.com/slarmoo/slarmoosbox.git",
+      "ref": "main",
+      "dir": "vendor/slarmoosbox",
+      "build": true,
+      "site": "website",
+      "bundle": true,
+      "license": "MIT"
+    }
+  ]
+}

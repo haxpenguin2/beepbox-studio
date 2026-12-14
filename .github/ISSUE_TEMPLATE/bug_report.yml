@@ -1,0 +1,41 @@
+name: Bug report
+description: Something doesn't work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead? Screenshots help.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: BeepBox Studio version
+      placeholder: "0.2.0 (see the label in the title bar, or the VERSION file)"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How did you install it?
+      options: [".deb", ".tar.gz / .zip (install.sh)", "From source (setup.sh)"]
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Distro and desktop
+      placeholder: "Arch Linux, niri (Wayland)"
+  - type: dropdown
+    id: box
+    attributes:
+      label: Which box?
+      options: [BeepBox, JummBox, UltraBox, "Slarmoo's Box", "Not box-specific"]
+  - type: textarea
+    id: logs
+    attributes:
+      label: Terminal output
+      description: Start the app from a terminal and paste anything it prints.
+      render: shell

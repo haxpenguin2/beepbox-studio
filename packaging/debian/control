@@ -1,0 +1,17 @@
+Package: beepbox-studio
+Version: @VERSION@
+Section: sound
+Priority: optional
+Architecture: all
+Installed-Size: @SIZE@
+Depends: python3 (>= 3.9), python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtwidgets, python3-pyside6.qtwebenginecore, python3-pyside6.qtwebenginewidgets
+Maintainer: Alice <noreply@users.noreply.github.com>
+Homepage: https://github.com/haxpenguin2/beepbox-studio
+Description: Offline desktop shell for BeepBox and its mods
+ BeepBox Studio wraps the open-source BeepBox chiptune sequencer (and the
+ JummBox and Slarmoo's Box mods) in a Qt desktop app. Editors run from local
+ files with network access blocked, and songs are kept in a local library with
+ autosave, import/export, and WAV/MP3 audio export.
+ .
+ The UI is described in a Qt Designer form, so it can be redesigned without
+ touching the Python code.

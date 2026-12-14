@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=BeepBox Studio
+GenericName=Chiptune Sequencer
+Comment=Offline desktop shell for BeepBox and its mods, with a local song library
+Exec=beepbox-studio
+Icon=beepbox-studio
+Terminal=false
+Categories=AudioVideo;Audio;Music;Midi;
+Keywords=beepbox;chiptune;music;sequencer;tracker;
+StartupWMClass=beepbox-studio

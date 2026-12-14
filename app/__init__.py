@@ -1,0 +1,1 @@
+"""BeepBox Studio desktop application."""

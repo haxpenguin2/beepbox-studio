@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="newPrefix">
+    <file>ui/images/alicepxo.png</file>
+  </qresource>
+</RCC>
