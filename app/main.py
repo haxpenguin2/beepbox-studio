@@ -9,6 +9,7 @@ from types import SimpleNamespace
 from urllib.parse import urlsplit
 
 from PySide6.QtCore import QSettings, QStandardPaths, Qt, QTimer, QUrl
+from PySide6.QtGui import QIcon
 from PySide6.QtWebEngineCore import (
     QWebEnginePage,
     QWebEngineProfile,
@@ -1256,6 +1257,7 @@ def main() -> int:
     app.setApplicationName("BeepBoxStudio")
     app.setApplicationDisplayName("BeepBox Studio")
     app.setDesktopFileName("beepbox-studio")  # matches the .desktop file / Wayland app_id
+    app.setWindowIcon(QIcon(str(PROJECT_ROOT / "assets" / "icon.png")))
 
     data_dir = Path(
         QStandardPaths.writableLocation(
